@@ -3,6 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00ffff&height=120&section=header&animation=fadeIn" width="100%" alt="Cyan Header Wave" />
 </div>
 
+
 <!-- ⚡ DYNAMIC TYPING BANNER ⚡ -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Praveen+Yadav+%7C+ML+%2B+Electrical+Eng;%F0%9F%A7%A0+Building+Intelligent+Pipelines+%26+Automation;%F0%9F%94%8C+Predictive+Analytics+%2B+Power+Systems." alt="Typing Banner" />
